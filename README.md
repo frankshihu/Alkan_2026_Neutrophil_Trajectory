@@ -4,7 +4,7 @@
 This repository contains all code and data required to reproduce the neutrophil
 trajectory analysis from:
 
-> **Divergent Myeloid Programming by Metastatic and Non_Invasive TNBC Shapes Systemic Immunity and Therapeutic Response **  
+> **S100A9-Dependent CXCR2hi Neutrophils Mediate Systemic Immune Suppression and Checkpoint Resistance in Metastatic TNBC **  
 > Alkan FK, et al, 2026
 
 ---
